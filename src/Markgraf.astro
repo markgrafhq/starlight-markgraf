@@ -4,18 +4,16 @@ import "./player.css";
 
 interface Props {
   src: string;
-  renderer?: "canvas" | "svg";
   class?: string;
   controls?: boolean;
 }
 
-const { src, renderer = "canvas", class: className, controls = true } = Astro.props;
+const { src, class: className, controls = true } = Astro.props;
 ---
 
 <StarlightMarkgrafPlayer
   client:visible
   src={src}
-  renderer={renderer}
   className={className}
   controls={controls}
 />
